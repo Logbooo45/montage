@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Média",
+  "description": "Plateforme professionnelle tout-en-un de création multimédia assistée par IA : scripts YouTube, voix off, design vocal, images, vidéo et montage multipiste.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
